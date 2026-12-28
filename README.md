@@ -7,6 +7,7 @@
 <p align="center">
 <a href="https://quotecompass5574.pinet.com"><b>Open the app</b></a> (<code>quotecompass5574.pinet.com</code> in Pi Browser) &nbsp;·&nbsp;
 <a href="https://youtu.be/qokISeMGX5A"><b>Watch the demo</b></a> (2:57) &nbsp;·&nbsp;
+<a href="https://www.youtube.com/shorts/iEn5WVFko30"><b>15-second Short</b></a> &nbsp;·&nbsp;
 <a href="#türkçe">Türkçe</a>
 </p>
 
